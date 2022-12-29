@@ -3,15 +3,19 @@
 Aqui vamos a ver mis retos de la L2 del trabajo de diseño 2D con inkscape
 
 ##Reto 1: Cabeza de un robot
+![image](https://github.com/alcabmo/Mecatronica-2022-2023/blob/main/inkscape/robot.svg)
 
 ##Reto 2: Dibuja un eslabón utilizando guías y ajustes a elementos
-![image](https://user-images.githubusercontent.com/78978241/209971280-c4fa29f6-de69-491c-b5d8-59fee6597b25.png)
+
+![image](https://github.com/alcabmo/Mecatronica-2022-2023/blob/main/inkscape/diferencia.svg)
 
 ##Reto 3: Eslabón con medidas
-![image](https://user-images.githubusercontent.com/78978241/209971315-dcf58217-37e2-4f27-a704-743e70be8cd2.png)
+
+![image](https://github.com/alcabmo/Mecatronica-2022-2023/blob/main/inkscape/medidas.svg)
 
 ##Reto 4: Cadena cinemática
-![image](https://user-images.githubusercontent.com/78978241/209971644-04d867e8-98c3-4dda-a833-57f11120df35.png)
+
+![image](https://github.com/alcabmo/Mecatronica-2022-2023/blob/main/inkscape/cadena.svg)
 
 ##Reto 5: Calcando
 Para calcar he usado una imagen de Mike Wasozki
